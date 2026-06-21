@@ -1,16 +1,23 @@
-## Hi there 👋
+# 👋 Hi there, I'm Subhash! You can call me Sushhhh 😄 haha.. 🙂
 
-<!--
-**subhash-dev-bit/subhash-dev-bit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🎯 About Me
 
-Here are some ideas to get you started:
+- 🌍 **Location**: Earth | India
+- 💻 **I'm a**: Hobby Coder & Web App Developer
+- 🎓 **Learning**: Spring Boot, Java, SQL, AI/ML
+- 🚀 **Building**: File organizer web app, automation tools
+- 🤝 **Open to**: Collaborating on projects
+- 📧 **Contact**: [hobbydev15@gmail.com](mailto:hobbydev15@gmail.com)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tech Stack
+
+**Languages:** Java • SQL   
+**Frameworks:** Spring Boot • Thymeleaf  
+**Tools:** Git • Maven • Eclipse IDE
+
+## 📁 Projects
+
+- **File Organizer Web App** - Organize files by extension
+- *(Coming Soon)* - Automation tools
+
+🚀 ** Happy Coding! **
